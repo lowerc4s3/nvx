@@ -45,7 +45,7 @@
 (set o.cursorline true) ; hl current line
 (set o.title true)
 (set o.winborder :none)
-(set o.completeopt "menu,menuone,popup,noselect")
+(set o.completeopt [:menu :menuone :popup :noselect])
 (set o.conceallevel 2) ; hide * markup for bold and italic, but not markers with substitutions
 (set o.wrap false)
 (set o.linebreak true) ; wrap lines at sensible points
@@ -93,12 +93,6 @@
 ;; don't leave visual mode when indenting
 (map :v "<" "<gv")
 (map :v ">" ">gv")
-
-;; window traversal shortcuts
-(map :n "<C-h>" "<C-w>h" {:desc "move to the left window"})
-(map :n "<C-j>" "<C-w>j" {:desc "move to the lower window"})
-(map :n "<C-k>" "<C-w>k" {:desc "move to the upper window"})
-(map :n "<C-l>" "<C-w>l" {:desc "move to the right window"})
 
 (map :i "<C-h>" "<Left>" {:desc "move left"})
 (map :i "<C-j>" "<Down>" {:desc "move down"})
